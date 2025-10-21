@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Unna:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+
+body{
+    background-color: #f08b3f;
+}
+h1{
+    font-family: "Unna", serif;
+    font-size: 55px;
+    font-style: normal;
+}
+
+h2{
+    font-family: "Unna", serif;
+    font-size: 40px;
+    font-style: normal;  
+}
+
+h3{
+    font-family: "Unna", serif;
+    font-size: 30px;
+    font-style: normal;
+}
+
+p{
+    font-family: "Montserrat", sans-serif;
+    font-size: 20px;
+    font-style: italic;
+    color: darkred;
+}
+
+a{
+    font-family: "Unna", serif;
+    font-size: 17px;
+    color: crimson;
+}
+
+.Tortilla{
+    li{
+        color: brown;
+    }
+    h3{
+        color: #6a040f;
+    }
+    p{
+        color: white;
+    }
+}
+
+div li{
+    color: #370617;
+}
+
+div h3{
+    color: #e9d8a6;
+}
+
+#colorAzul{
+    color: #001219;
+}
